@@ -42,3 +42,9 @@
     <td>Handwritten digit recognition using MNIST</td>
     <td><a href="https://github.com/santoshpanda1995/Python-for-all/blob/main/MNIST_image_classification.ipynb">[Link]</a></td>
   </tr>
+
+  <tr>
+    <td>7</td>
+    <td>EDA on Boston Housing Dataset and Linear Regression</td>
+    <td><a href="https://github.com/santoshpanda1995/Python-for-all/blob/main/Linear_Regression_Boston%20(2).ipynb">[Link]</a></td>
+  </tr>
