@@ -50,7 +50,7 @@
   </tr>
 
   <tr>
-    <td>7</td>
+    <td>8</td>
     <td>EDA on Salary Dataset and Linear Regression</td>
     <td><a href="https://github.com/santoshpanda1995/Python-for-all/blob/main/Linear_Regression_Salary%20(1).ipynb">[Link]</a></td>
   </tr>
