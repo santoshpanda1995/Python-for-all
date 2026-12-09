@@ -20,6 +20,13 @@
   </tr>
 
   <tr>
+    <td>2</td>
+    <td>Basic Numpy Array Operations</td>
+    <td><a href="https://github.com/santoshpanda1995/Python-for-all/blob/main/Numpy_basic_array_operations.ipynb">[Link]</a></td>
+  </tr>
+  
+
+  <tr>
     <td>3</td>
     <td>Basics of Pandas</td>
     <td><a href="https://github.com/santoshpanda1995/Pandas-Programs">[Link]</a></td>
