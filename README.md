@@ -33,6 +33,13 @@
   </tr>
 
   <tr>
+    <td>3</td>
+    <td>Handling missing data</td>
+    <td><a href="https://github.com/santoshpanda1995/Python-for-all/blob/main/Handling_Missing_Data.ipynb">[Link]</a></td>
+  </tr>
+  
+
+  <tr>
     <td>4</td>
     <td>Basics of Matplotlib</td>
     <td><a href="https://github.com/santoshpanda1995/Matplotlib-Programs">[Link]</a></td>
